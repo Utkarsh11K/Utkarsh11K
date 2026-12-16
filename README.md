@@ -37,17 +37,6 @@
 
 </div>
 
-<!-- Socials -->
-
-<div align="center">
-
-## 🌐 Connect with Me 🍬
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=instagram\&logoColor=white)](https://www.instagram.com/utkarsh_kadu_/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/utkarsh-kadu-465542281/)
-
-</div>
-
 <!-- Snake -->
 
 <div align="center">
@@ -55,16 +44,6 @@
 ![snake gif](https://github.com/Utkarsh11K/Utkarsh11K/blob/output/github-snake-dark.svg)
 
 </div>
-
-<!-- 3D City & Fish Tank -->
-
-<p align="center">
-  <img src="profile/city-3d.svg" width="100%" alt="Utkarsh11K's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
-</p>
-
-<p align="center">
-  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of Utkarsh11K's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
-</p>
 
 <!-- Counter -->
 
