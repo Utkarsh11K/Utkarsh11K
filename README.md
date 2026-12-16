@@ -21,14 +21,6 @@
   <a href="https://github.com/Utkarsh11K/LIGHTSPEED"><img src="assets/project-lightspeed.svg" width="49%" alt="LIGHTSPEED: Open-source project repository on GitHub."></a>
 </p>
 
-<!-- Stats -->
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Utkarsh11K&theme=aura&hide_border=true&include_all_commits=true&count_private=true" width="55%" /> </br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Utkarsh11K&theme=aura&hide_border=true" width="50%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Utkarsh11K&theme=aura&hide_border=true&include_all_commits=true&count_private=true&layout=compact" width="36%" /> </br>
-</div>
-
 <!-- Skills -->
 
 <div align="center">
@@ -37,13 +29,15 @@
 
 </div>
 
-<!-- Snake -->
+<!-- 3D City & Fish Tank -->
 
-<div align="center">
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="Utkarsh11K's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
 
-![snake gif](https://github.com/Utkarsh11K/Utkarsh11K/blob/output/github-snake-dark.svg)
-
-</div>
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of Utkarsh11K's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>
 
 <!-- Counter -->
 
